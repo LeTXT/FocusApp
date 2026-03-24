@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusApp | Produtividade com clareza</title>
+  <meta
+    name="description"
+    content="FocusApp organiza seu dia, reduz distrações e transforma planejamento em execução."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <nav class="nav">
+      <div class="brand">FocusApp</div>
+      <a class="nav-cta" href="#comprar">Comprar agora</a>
+    </nav>
+
+    <section class="hero-content">
+      <div class="hero-copy">
+        <p class="eyebrow">Seu foco merece estrutura</p>
+        <h1>Trabalhe com menos distração e mais resultado todos os dias.</h1>
+        <p class="hero-text">
+          O FocusApp foi criado para quem começa o dia cheio de tarefas, mas termina com a sensação
+          de que não avançou no que realmente importa.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#comprar">Quero o FocusApp</a>
+          <a class="button button-secondary" href="#prova-social">Ver resultados</a>
+        </div>
+        <div class="hero-metrics">
+          <div>
+            <strong>12 mil+</strong>
+            <span>downloads</span>
+          </div>
+          <div>
+            <strong>4,9/5</strong>
+            <span>avaliação média</span>
+          </div>
+          <div>
+            <strong>7 dias</strong>
+            <span>para sentir diferença</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="app-window">
+          <div class="window-bar">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+          <div class="focus-score">
+            <p>Índice de foco</p>
+            <strong id="focus-score">82%</strong>
+          </div>
+          <ul class="task-list">
+            <li><span>Planejamento diário</span><b>Concluído</b></li>
+            <li><span>Bloco profundo de 90 min</span><b>Em andamento</b></li>
+            <li><span>Pausas inteligentes</span><b>Agendado</b></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section problem-solution-benefit" id="como-funciona">
+      <div class="section-heading">
+        <p class="eyebrow">Do caos para a clareza</p>
+        <h2>Uma jornada simples para recuperar sua produtividade.</h2>
+      </div>
+
+      <div class="cards-grid">
+        <article class="info-card">
+          <span class="card-tag">Problema</span>
+          <h3>Muitas tarefas, pouca prioridade</h3>
+          <p>
+            Você pula entre notificações, listas soltas e urgências aleatórias. No fim do dia,
+            a mente cansa antes dos resultados aparecerem.
+          </p>
+        </article>
+
+        <article class="info-card featured-card">
+          <span class="card-tag">Solução</span>
+          <h3>FocusApp organiza, direciona e protege seu tempo</h3>
+          <p>
+            Centralize tarefas, defina metas reais e use blocos guiados de concentração para
+            manter ritmo sem se perder no caminho.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <span class="card-tag">Benefício</span>
+          <h3>Mais entrega com menos desgaste</h3>
+          <p>
+            Você ganha clareza para decidir, constância para executar e energia para terminar
+            o dia sentindo progresso de verdade.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section demo-section" id="demonstracao">
+      <div class="section-heading">
+        <p class="eyebrow">Demonstração do produto</p>
+        <h2>Veja como o FocusApp organiza seu dia na prática.</h2>
+        <p>
+          Uma prévia visual da experiência real do app para mostrar como planejamento, foco e revisão
+          semanal trabalham juntos.
+        </p>
+      </div>
+
+      <div class="demo-layout">
+        <article class="demo-feature">
+          <span class="card-tag">Tela 1</span>
+          <h3>Painel diário com prioridades claras</h3>
+          <p>
+            Veja as tarefas do dia, o bloco principal de concentração e o que realmente precisa ser
+            concluído primeiro.
+          </p>
+          <a class="button button-secondary" href="#comprar">Quero acessar essa experiência</a>
+        </article>
+
+        <div class="demo-gallery">
+          <article class="demo-card demo-card-large" data-float-card>
+            <div class="demo-topline">
+              <span>Hoje</span>
+              <b>3 prioridades</b>
+            </div>
+            <strong>Dashboard de foco</strong>
+            <ul class="demo-list">
+              <li><span>Escrever proposta comercial</span><b>09:00</b></li>
+              <li><span>Sessão profunda</span><b>90 min</b></li>
+              <li><span>Revisão do dia</span><b>17:30</b></li>
+            </ul>
+          </article>
+
+          <article class="demo-card" data-float-card>
+            <div class="demo-topline">
+              <span>Modo foco</span>
+              <b>Ativo</b>
+            </div>
+            <strong>Tempo protegido</strong>
+            <p>Notificações pausadas, meta visível e contagem regressiva para execução sem ruído.</p>
+          </article>
+
+          <article class="demo-card accent-card" data-float-card>
+            <div class="demo-topline">
+              <span>Relatório</span>
+              <b>Semana</b>
+            </div>
+            <strong>Consistência em alta</strong>
+            <p>5 dias com bloco profundo completo e 82% de metas entregues no período.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section social-proof" id="prova-social">
+      <div class="section-heading">
+        <p class="eyebrow">Prova social</p>
+        <h2>Pessoas reais usando foco como vantagem competitiva.</h2>
+      </div>
+
+      <div class="testimonials">
+        <article class="testimonial">
+          <p>
+            “Eu vivia apagando incêndio. Com o FocusApp, minhas manhãs finalmente têm direção.”
+          </p>
+          <strong>Marina Costa</strong>
+          <span>Designer freelancer</span>
+        </article>
+        <article class="testimonial">
+          <p>
+            “O app me ajudou a transformar rotina em sistema. Hoje entrego mais e termino o dia leve.”
+          </p>
+          <strong>Rafael Lima</strong>
+          <span>Gestor de projetos</span>
+        </article>
+        <article class="testimonial">
+          <p>
+            “A clareza que eu precisava estava em uma interface simples e objetiva. Virou hábito em uma semana.”
+          </p>
+          <strong>Juliana Alves</strong>
+          <span>Infoprodutora</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section offer" id="comprar">
+      <div class="offer-panel">
+        <div>
+          <p class="eyebrow">Oferta de lançamento</p>
+          <h2>Comece hoje a trabalhar com foco intencional.</h2>
+          <p>
+            Acesso imediato ao FocusApp, atualizações inclusas e uma experiência pensada para
+            quem quer produzir com menos ansiedade.
+          </p>
+        </div>
+
+        <div class="price-box">
+          <span class="price-label">Pagamento único</span>
+          <strong>R$ 47</strong>
+          <p>Liberação instantânea após a compra.</p>
+          <a class="button button-primary button-full" href="https://pay.hotmart.com/" target="_blank" rel="noreferrer">
+            Comprar agora
+          </a>
+          <small>7 dias de garantia para testar com tranquilidade.</small>
+        </div>
+      </div>
+    </section>
+
+    <section class="section legal-section" id="legal">
+      <div class="section-heading">
+        <p class="eyebrow">Transparência</p>
+        <h2>Informações importantes para uma compra com mais segurança.</h2>
+      </div>
+
+      <div class="legal-grid">
+        <article class="legal-card" id="privacidade">
+          <span class="card-tag">Política de privacidade</span>
+          <h3>Seus dados usados com clareza</h3>
+          <p>
+            O FocusApp coleta apenas as informações necessárias para liberar acesso, melhorar a
+            experiência e enviar comunicações relacionadas ao produto. Seus dados não são vendidos a terceiros.
+          </p>
+        </article>
+
+        <article class="legal-card" id="termos">
+          <span class="card-tag">Termos de uso</span>
+          <h3>Condições simples e objetivas</h3>
+          <p>
+            Ao adquirir o FocusApp, você recebe acesso ao produto conforme a oferta apresentada,
+            com uso individual, suporte aos recursos prometidos e garantia dentro do prazo informado.
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-shell">
+      <div class="footer-brand">
+        <div class="brand">FocusApp</div>
+        <p>
+          Produtividade com clareza para quem quer transformar intenção em rotina e rotina em resultado.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <div>
+          <span class="footer-title">Navegação</span>
+          <a href="#como-funciona">Como funciona</a>
+          <a href="#demonstracao">Demonstração</a>
+          <a href="#prova-social">Prova social</a>
+          <a href="#comprar">Comprar</a>
+        </div>
+
+        <div>
+          <span class="footer-title">Confiança</span>
+          <p>Acesso imediato</p>
+          <p>Pagamento único</p>
+          <p>7 dias de garantia</p>
+        </div>
+
+        <div>
+          <span class="footer-title">Legal</span>
+          <a href="#privacidade">Política de privacidade</a>
+          <a href="#termos">Termos de uso</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>FocusApp. Menos distração, mais direção.</p>
+      <a href="#comprar">Começar agora</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
